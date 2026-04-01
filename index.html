@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Naththakuzhi Village</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+    <h1>Naththakkuzhi</h1>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- Image Slider -->
+<div class="slider">
+    <img id="slide" src="img1.jpg" alt="Village Image">
+</div>
+<div class="area">
+<h2>Welcome to Naththakkuzhi Village</h2>
+<h3>🔥 Draupathi Amman Theemithi Festival – Naththakkuzhi Village</h3>
+<p> Location:
+Naththakkuzhi
+(Ariyalur District, <br>
+Sendurai Taluk, <br>
+Manappathur Post)</p>
+<hr>
+<h3>🛕 About the Festival</h3>
+<p>The Theemithi (fire-walking) festival is dedicated to Draupadi Amman, a powerful and respected figure from the epic Mahabharata.</p>
+<hr>
+<h4>She symbolizes:</h4>
+<p>Justice ⚖️<br>
+Courage 💪<br>
+Divine feminine power✨<br></p>
+<p>The festival is a strong expression of devotion and faith among the villagers.</p>
+<hr>
+<h2>🎉 How the Festival is Celebrated</h2>
+<p>This festival takes place once every year in your village and brings together the entire community.</p>
+<h2>1️⃣ Kaappu Kattudhal (Sacred Protection Ritual)</h2>
+<ul>
+    <li>Marks the beginning of the festival</li>
+    <li>A sacred thread or protection is tied</li>
+    <li>Devotees begin fasting and follow strict spiritual practices</li>
+</ul>
+<hr>
+<h2>2️⃣ Mahabharata Storytelling & Performances</h2>
+<ul>
+    <li>Stories from the Mahabharata are narrated at night</li>
+    <li>Traditional dramas or therukoothu performances are held</li>
+    <li>Characters like Draupadi, Arjuna, and Karna are enacted</li>
+</ul>
+<hr>
+<h2>3️⃣ 🔥 Theemithi (Fire-Walking Ceremony)</h2>
+<ul>
+    <li>The most important event of the festival</li>
+    <li>A long pit of burning charcoal is prepared</li>
+</ul>
+<h3>Devotees:</h3>
+<ul>
+    <li>Observe fasting</li>
+    <li>Pray deeply</li>
+    <li>Walk barefoot across the fire</li>
+</ul>
+<p>👉 This act represents ultimate faith and surrender to the Goddess</p>
+<p>👉 People believe Draupadi Amman protects them from harm</p>
+<hr>
+<h2>4️⃣ Processions and Special Poojas</h2>
+<ul>
+    <li>The Goddess is beautifully decorated</li>
+    <li>Taken in a grand procession around the village</li>
+    <li>Traditional music, drums, and large gatherings create a festive atmosphere</li>
+</ul>
+<hr>
+<h2>🌾 Community Significance</h2>
+<p>This festival is not just religious—it is social and cultural:</p>
+<ul>
+    <li>Brings all villagers together 🤝</li>
+    <li>People who live outside return to the village</li>
+    <li>Strengthens unity and identity of Naththakkuzhi</li>
+</ul>
+<hr>
+<h2>🙏 Beliefs and Faith</h2>
+<p>The villagers strongly believe:</p>
+<ul>
+    <li>Fire-walking removes difficulties in life</li>
+    <li>Blessings of the Goddess bring prosperity</li>
+    <li>The Goddess protects her devotees always</li>
+</ul>
+<hr>
+<h2>❤️ Cultural Importance</h2>
+<p>Festivals like this are the heart of Tamil village culture.</p>
+<p>They preserve:</p>
+<ul>
+    <li>Traditions</li>
+    <li>Stories from epics</li>
+    <li>Deep-rooted faith</li>
+</ul>
+
+
+</div>
+
+<section class="home-content">
+    
+    <p>Ariyalur District | Sendurai TK</p>
+
+    <!-- Location Button -->
+    <a href="https://www.google.com/maps?q=Naththakuzhi,Ariyalur,Tamil Nadu,621709" target="_blank">
+        <button class="map-btn">View Location 📍</button>
+    </a>
+</section>
+
+<script>
+    let images = ["img1.png", "img2.png", "img3.png", "img4.png", "img5.png", "img6.png"];
+    let i = 0;
+
+    function changeImage() {
+        i++;
+        if (i >= images.length) {
+            i = 0;
+        }
+        document.getElementById("slide").src = images[i];
+    }
+
+    setInterval(changeImage, 3000);
+</script>
+
+</body>
+</html>
